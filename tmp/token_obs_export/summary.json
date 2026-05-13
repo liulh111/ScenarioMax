@@ -1,0 +1,23 @@
+{
+  "export_mode": "json",
+  "log_name": "2021.09.29.14.44.26_veh-28_00337_00504",
+  "token": "00016f8b45c25a1d",
+  "timestamp": 1632927205299614,
+  "map_name": "us-ma-boston",
+  "map_version": "nuplan-maps-v1.0",
+  "scenario_duration": 9.0,
+  "subsample_ratio": 0.5,
+  "dataset_version": "navsim_token_eval",
+  "json_path": "/data/llh/navsim_workspace/ScenarioMax/tmp/token_obs_export/nuPlan_navsim_token_eval_00016f8b45c25a1d.json",
+  "gpudrive_metadata": {
+    "sdc_track_index": 3,
+    "log_name": "2021.09.29.14.44.26_veh-28_00337_00504",
+    "initial_lidar_timestamp": 1632927205299614,
+    "map_name": "us-ma-boston",
+    "objects_of_interest": [],
+    "tracks_to_predict": [],
+    "average_distance_traveled": 12.657502174377441,
+    "scenario_type": "manual_token_eval+00016f8b45c25a1d"
+  },
+  "notes": "Official ScenarioMax GPUDrive JSON export completed. No madrona_gpudrive or torch import was required."
+}

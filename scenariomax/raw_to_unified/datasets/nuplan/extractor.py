@@ -136,7 +136,7 @@ def extract_dynamic_agents(scenario: NuPlanScenario, center: list[float]) -> dic
     for frame_idx, detection_frame in enumerate(tracked_frames):
         for nuplan_agent_id, agent_state in detection_frame.items():
             # Validate agent state object type
-            if not isinstance(agent_state, Agent | StaticObject):
+            if not isinstance(agent_state, (Agent, StaticObject)):
                 continue
 
             # Map nuPlan agent type to unified type system

@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """
 Unified conversion pipeline supporting all dataset transformation use cases.
 

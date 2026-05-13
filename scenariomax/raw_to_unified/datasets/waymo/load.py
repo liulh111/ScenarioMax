@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 import os
 
 import scenariomax.raw_to_unified.datasets.waymo.waymo_protos.scenario_pb2 as scenario_pb2

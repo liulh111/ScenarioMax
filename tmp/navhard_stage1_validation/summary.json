@@ -1,0 +1,23 @@
+{
+  "export_mode": "json",
+  "log_name": "2021.10.06.08.16.17_veh-52_00922_01296",
+  "token": "5d2ee89308f958be",
+  "timestamp": 1633509210700100,
+  "map_name": "sg-one-north",
+  "map_version": "nuplan-maps-v1.0",
+  "scenario_duration": 9.0,
+  "subsample_ratio": 0.5,
+  "dataset_version": "navsim_token_eval",
+  "json_path": "/data/llh/navsim_workspace/ScenarioMax/tmp/navhard_stage1_validation/nuPlan_navsim_token_eval_5d2ee89308f958be.json",
+  "gpudrive_metadata": {
+    "sdc_track_index": 2,
+    "log_name": "2021.10.06.08.16.17_veh-52_00922_01296",
+    "initial_lidar_timestamp": 1633509210700100,
+    "map_name": "sg-one-north",
+    "objects_of_interest": [],
+    "tracks_to_predict": [],
+    "average_distance_traveled": 24.54486127011478,
+    "scenario_type": "manual_token_eval+5d2ee89308f958be"
+  },
+  "notes": "Official ScenarioMax GPUDrive JSON export completed. No madrona_gpudrive or torch import was required."
+}
