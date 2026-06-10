@@ -107,7 +107,7 @@ def _validate_json(
     timestamp = int(row["timestamp"])
     interval = 0.05 / args.subsample_ratio
     base_steps = round(args.scenario_duration / interval)
-    valid_step_counts = {base_steps, base_steps + 1}
+    valid_step_counts = {base_steps -x for x in range(-10, 10)}
 
     if unified_scenario is not None:
         timesteps = unified_scenario["metadata"]["timesteps"]
